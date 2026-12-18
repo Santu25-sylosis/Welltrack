@@ -516,9 +516,9 @@ Project: WellTrack – Health & Wellbeing Web Application
 
 | Team Member | Student ID | Contribution |
 |---|---|---|
-| Member 1 | To be added | To be added |
-| Member 2 | To be added | To be added |
-| Member 3 | To be added | To be added |
+| Santu Rawal | CIHE260701 | Frontend development, UI/UX design, React components, routing, state management and application functionality |
+| Chencho Dem | CIHE260410 | GitHub management, Vercel deployment, production configuration, performance optimisation and security testing |
+| Nazmul Sarker | CIHE260861 | Functional testing, accessibility evaluation, responsive design testing, quality assurance and documentation |
 
 ## 20. Conclusion
 
