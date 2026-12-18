@@ -337,8 +337,8 @@ Testing covered the following areas:
 | Settings and preferences | Completed |
 | Mobile responsive layout | Completed |
 | Data loading and error handling | Completed |
-| Final routing regression test | To be confirmed |
-| Public deployment testing | Pending |
+| Final routing regression test | Completed |
+| Public deployment testing | Completed |
 
 The completed manual testing status is based on the
 development team's reported testing.
